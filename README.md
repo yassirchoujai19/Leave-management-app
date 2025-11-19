@@ -3,8 +3,7 @@
 **A modern, beautiful, and blazing-fast leave request app**  
 Built entirely with **Bun + Vue 3 + Pinia + DaisyUI**
 
-![LeaveFlow Preview]([https://raw.githubusercontent.com/nextrieb/bun-vue-leave-management/main/preview.png](https://leave-management-app-sooty.vercel.app/))
-
+![LeaveFlow Preview](https://raw.githubusercontent.com/nextrieb/bun-vue-leave-management/main/preview.png)
 > Fully functional HR mini-app • Dark/Light mode • Real-time dashboard • Persistent storage • Zero npm
 
 Live Demo → https://leave-management-app-sooty.vercel.app/ 
