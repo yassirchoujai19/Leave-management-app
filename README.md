@@ -7,7 +7,7 @@ Built entirely with **Bun + Vue 3 + Pinia + DaisyUI**
 
 > Fully functional HR mini-app • Dark/Light mode • Real-time dashboard • Persistent storage • Zero npm
 
-Live Demo → https://bun-vue-leave-management.vercel.app (coming soon if deployed)
+Live Demo → https://leave-management-app-sooty.vercel.app/ 
 
 ## Features
 
