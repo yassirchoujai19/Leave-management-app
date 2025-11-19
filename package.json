@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "bun run --bun vite",
-    "build": "bun run --bun vue-tsc --noEmit && bun run --bun vite build",
-    "preview": "bun run --bun vite preview"
+    "build": "bun vue-tsc --noEmit && bun vite build",
+    "preview": "bun vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore"
   },
   "dependencies": {
     "vue": "^3.5.0",

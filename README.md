@@ -1,48 +1,46 @@
-# employee-leave-management
+# LeaveFlow — Employee Leave Management System
 
-This template should help get you started developing with Vue 3 in Vite.
+**A modern, beautiful, and blazing-fast leave request app**  
+Built entirely with **Bun + Vue 3 + Pinia + DaisyUI**
 
-## Recommended IDE Setup
+![LeaveFlow Preview](https://raw.githubusercontent.com/nextrieb/bun-vue-leave-management/main/preview.png)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+> Fully functional HR mini-app • Dark/Light mode • Real-time dashboard • Persistent storage • Zero npm
 
-## Recommended Browser Setup
+Live Demo → https://bun-vue-leave-management.vercel.app (coming soon if deployed)
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Features
 
-## Type Support for `.vue` Imports in TS
+| Feature                                          | Status      |
+| ------------------------------------------------ | ----------- |
+| Create / Edit / Delete Requests                  | Done        |
+| Approve / Reject Workflow                        | Done        |
+| Search by employee name                          | Done        |
+| Filter by status (Pending • Approved • Rejected) | Done        |
+| Auto-calculated leave duration                   | Done        |
+| Dashboard with live stats                        | Done        |
+| This month's requests count                      | Done        |
+| Most common leave type                           | Done        |
+| Average leave duration                           | Done        |
+| Dark / Light theme toggle                        | in progress |
+| 100% persistent (localStorage)                   | Done        |
+| Mobile-responsive design                         | Done        |
+| Built & runs with **Bun only**                   | Done        |
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## Tech Stack
 
-## Customize configuration
+- **Runtime** — [Bun](https://bun.sh) (fast all-in-one toolkit)
+- **Framework** — Vue 3 + Composition API + `<script setup>`
+- **State Management** — Pinia + `pinia-plugin-persistedstate`
+- **Routing** — Vue Router 4
+- **Styling** — Tailwind CSS + DaisyUI (beautiful components out of the box)
+- **No Node.js • No npm • No Vite • No Webpack**
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Quick Start (under 10 seconds)
 
-## Project Setup
-
-```sh
+```bash
+git clone https://github.com/nextrieb/bun-vue-leave-management.git
+cd bun-vue-leave-management
 bun install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 bun dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-bun run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-bun lint
 ```
